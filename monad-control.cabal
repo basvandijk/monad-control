@@ -69,4 +69,4 @@ library
     , stm                  >=2.3   && <2.6
     , transformers         >=0.2   && <0.7
     , transformers-base    >=0.4.6 && <0.5
-    , transformers-compat  >=0.6.1 && <0.8
+    , transformers-compat  >=0.6.1 && <0.9
